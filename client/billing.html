@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Billing Management</h1>
+
+<form id="billingForm">
+
+<input type="text" id="patient" placeholder="Patient Name" required>
+
+<input type="number" id="consultationFee" placeholder="Consultation Fee" required>
+
+<input type="number" id="medicineFee" placeholder="Medicine Fee" required>
+
+<input type="number" id="testFee" placeholder="Test Fee" required>
+
+<button type="submit">Generate Bill</button>
+
+</form>
+
+<h2>Billing List</h2>
+
+<ul id="billingList"></ul>
+
+<a href="dashboard.html">
+<button>Back to Dashboard</button>
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

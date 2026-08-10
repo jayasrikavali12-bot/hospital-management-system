@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospital Dashboard</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>Hospital</h2>
+
+        <button type="button"
+            onclick="window.location.href='doctors.html'">
+            Doctors
+        </button>
+
+        <button type="button"
+            onclick="window.location.href='patients.html'">
+            Patients
+        </button>
+
+        <button type="button"
+            onclick="window.location.href='appointment.html'">
+            Appointments
+        </button>
+
+        <button type="button"
+            onclick="window.location.href='billing.html'">
+            Billing
+        </button>
+
+        <button type="button"
+            onclick="window.location.href='index.html'">
+            Logout
+        </button>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <h1>Hospital Management Dashboard</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Total Doctors</h2>
+                <h3 id="doctorCount">0</h3>
+            </div>
+
+            <div class="card">
+                <h2>Total Patients</h2>
+                <h3 id="patientCount">0</h3>
+            </div>
+
+            <div class="card">
+                <h2>Total Appointments</h2>
+                <h3 id="appointmentCount">0</h3>
+            </div>
+
+        </div>
+
+
+        <!-- Management Buttons -->
+
+        <div class="management-buttons">
+
+            <a href="doctors.html">
+                <button type="button">Doctor Management</button>
+            </a>
+
+            <a href="patients.html">
+                <button type="button">Patient Management</button>
+            </a>
+
+            <a href="appointment.html">
+                <button type="button">Appointment Management</button>
+            </a>
+
+            <a href="billing.html">
+                <button type="button">Billing Management</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
